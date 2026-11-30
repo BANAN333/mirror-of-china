@@ -40,7 +40,7 @@ jobs:
         with:
           path: ./site
 
-            - name: Wait for artifact
+      - name: Wait for artifact
         run: sleep 20
 
       - id: deployment
