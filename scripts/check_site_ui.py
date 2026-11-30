@@ -52,6 +52,8 @@ from build_mirror_sections import verify as verify_full_layout
 verify_full_layout()
 from build_mirror_locale import verify as verify_locale
 verify_locale()
+from build_mirror_seo import verify as verify_seo
+verify_seo()
 
 old = read('resources/index.html')
 if 'content="0; url=../ru/resources/index.html"' not in old:
