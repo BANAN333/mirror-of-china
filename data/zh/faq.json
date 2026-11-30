@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "language": "zh",
     "university": "RUT_MIIT",
-    "last_updated": "2026-11-13",
+    "last_updated": "2026-11-30",
     "source_of_truth": "https://www.rut-miit.ru/page/120705"
   },
   "items": [
@@ -305,15 +305,15 @@
       "id": "rut-miit.student_life.dormitory_procedure.0001",
       "category": "student_life",
       "question": "外国学生如何申请俄罗斯交通大学的宿舍入住通知？",
-      "answer": "俄罗斯交通大学官方《外国学生指南》说明，宿舍入住通知（入住凭单）会出现在学生个人账户中，无需打印。入住时须提供学校规定的材料，包括身份证件及俄罗斯交通大学校医院出具的健康证明。若学生入学时未获得宿舍床位，指南建议将申请发送至国际合作管理部门邮箱 cmam_miit@mail.ru，或前往1302室咨询。学校设有宿舍并不意味着每位学生都会自动获得床位。",
+      "answer": "根据俄罗斯交通大学官方外国学生指南，宿舍入住凭单会出现在学生个人账户中，无需打印。外国学生指南注明的有效期为30个工作日，但学校不同官方资料中的期限有所不同，实际适用期限请向国际合作部门确认。入住时需提供护照及复印件、护照译本、移民卡、居留登记证明、学校综合门诊部出具的健康证明，以及三张3x4厘米的彩色哑光照片。如果入学时未获分配宿舍床位，可将申请发送至cmam_miit@mail.ru，或前往1302室咨询。",
       "source": {
         "url": "https://navigator.rut-miit.ru/cmam",
         "title": "Навигатор иностранного студента РУТ — общежития",
         "type": "official_site"
       },
-      "last_verified": "2026-11-13",
+      "last_verified": "2026-11-30",
       "status": "verified",
-      "notes": "来源核对日期：2026-11-13。依据：Блок «Общежития»。Отдельный FAQ 9 описывает факт наличия общежитий; эта запись — процедуру получения ордера и обращения за местом."
+      "notes": "International student navigator states 30 working days. General navigator states 10 working days. Order No. 663/a dated 2024-08-30 specifies a separate six-month cancellation period for international students. Current applicable deadline requires confirmation by the university. FAQ reports the discrepancy without guaranteeing a deadline."
     },
     {
       "id": "rut-miit.student_life.foreign_scholarship.0001",
@@ -342,6 +342,34 @@
       "last_verified": "2026-11-13",
       "status": "verified",
       "notes": "来源核对日期：2026-11-13。依据：Блоки «Расписание занятий» и «Работа с личным кабинетом и ЭИОС»。Информация о доступе и расписании подтверждена официальным навигатором; нет обязательного обещания точных сроков появления расписания."
+    },
+    {
+      "id": "rut-miit.international.neusoft.0001",
+      "category": "international",
+      "question": "俄罗斯交通大学与大连东软信息学院有IT双学位项目吗？",
+      "answer": "有。俄罗斯交通大学高等工程学院与大连东软信息学院（Neusoft）合作开设了交通领域的IT服务与数据处理技术项目。学生在俄罗斯和中国学习，成功完成项目后可获得两校文凭。具体招生条件和学习安排请向高等工程学院确认。",
+      "source": {
+        "url": "https://wish.rut.digital/tpost/bv1yuptox1-rossiisko-kitaiskaya-it-programma-v-vish",
+        "title": "俄罗斯交通大学高等工程学院中俄IT合作项目",
+        "type": "official_site"
+      },
+      "last_verified": "2026-11-30",
+      "status": "verified",
+      "notes": "Official WISH source checked. Chinese translation reviewed with DeepSeek."
+    },
+    {
+      "id": "rut-miit.international.cueb.0001",
+      "category": "international",
+      "question": "俄罗斯交通大学是否有国际运输物流双学位项目？",
+      "answer": "有。俄罗斯交通大学开设国际运输物流中俄合作本科项目，专业代码为38.03.02（管理学）。该项目提供获得俄罗斯交通大学和首都经济贸易大学（CUEB）两校文凭的机会。具体招生条件请查阅学校官方网站。",
+      "source": {
+        "url": "https://www.miit.ru/page/182251",
+        "title": "国际运输物流中俄合作项目",
+        "type": "official_site"
+      },
+      "last_verified": "2026-11-30",
+      "status": "verified",
+      "notes": "Official RUT program page checked. Chinese translation reviewed with DeepSeek."
     }
   ]
 }
