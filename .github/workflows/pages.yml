@@ -1,4 +1,4 @@
-﻿name: Publish Mirror of China
+name: Publish Mirror of China
 
 on:
   push:
@@ -23,6 +23,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v6
         with:
@@ -54,3 +56,10 @@ jobs:
       - id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow about changed pages
+        if: ${{ success() && github.event_name == 'push' && (steps.deployment.outcome == 'success' || steps.deployment_retry.outcome == 'success') }}
+        continue-on-error: true
+        env:
+          INDEXNOW_BEFORE: ${{ github.event.before }}
+        run: python scripts/notify_indexnow.py --before "$INDEXNOW_BEFORE"
