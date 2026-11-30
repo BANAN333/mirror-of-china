@@ -44,8 +44,14 @@ for relative in pages:
         errors.append(f'{relative}: duplicate V5 navigation')
 
 home = read('index.html')
-if 'MIRROR_HOME_GUARD_BEGIN' not in home or 'classList.remove("mc-zh-pending")' not in home:
-    errors.append('index.html: language flicker guard missing')
+if 'assets/mirror-portal.js' not in home or 'zh/index.html' not in home:
+    errors.append('index.html: new portal or language links missing')
+from build_mirror_theme import verify as verify_mirror_theme
+verify_mirror_theme()
+from build_mirror_sections import verify as verify_full_layout
+verify_full_layout()
+from build_mirror_locale import verify as verify_locale
+verify_locale()
 
 old = read('resources/index.html')
 if 'content="0; url=../ru/resources/index.html"' not in old:
@@ -61,4 +67,4 @@ if '.mc-lang, .v5-switch' not in application or '.mc-links a[href*=' not in appl
 
 if errors:
     raise SystemExit('MVP UI validation failed:\n- ' + '\n- '.join(errors))
-print('OK: one navbar per page, six RU/ZH platforms, immediate redirect, V5 routes, locale guard')
+print('OK: one navbar per page, six RU/ZH platforms, immediate redirect, V5 routes, full themed portal')
