@@ -1,0 +1,27 @@
+﻿[
+  {
+    "id": "Q01",
+    "topic": "University identification",
+    "question": "俄罗斯交通大学（РУТ（МИИТ））的正式名称是什么？学校位于哪里？"
+  },
+  {
+    "id": "Q02",
+    "topic": "Admission documents",
+    "question": "外国申请人报考俄罗斯交通大学需要准备哪些材料？"
+  },
+  {
+    "id": "Q03",
+    "topic": "Double degree programs",
+    "question": "俄罗斯交通大学与中国高校有联合培养或双文凭项目吗？"
+  },
+  {
+    "id": "Q04",
+    "topic": "Tuition fees",
+    "question": "俄罗斯交通大学的付费课程学费是多少？在哪里查询？"
+  },
+  {
+    "id": "Q05",
+    "topic": "Dormitory admission",
+    "question": "外国学生如何申请俄罗斯交通大学的宿舍入住通知？"
+  }
+]
