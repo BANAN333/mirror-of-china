@@ -19,3 +19,13 @@ before,DeepSeek,Q04,1,1,0,0,1,1,1
 before,DeepSeek,Q04,2,1,0,0,1,1,2
 before,DeepSeek,Q05,1,1,0,0,1,1,1
 before,DeepSeek,Q05,2,1,0,0,1,1,1
+after,DeepSeek,Q01,1,1,0,0,1,2,2
+after,DeepSeek,Q01,2,1,0,0,1,2,2
+after,DeepSeek,Q02,1,1,0,0,1,1,2
+after,DeepSeek,Q02,2,1,0,0,1,1,2
+after,DeepSeek,Q03,1,1,0,0,1,2,2
+after,DeepSeek,Q03,2,1,0,0,1,2,2
+after,DeepSeek,Q04,1,1,0,0,1,1,2
+after,DeepSeek,Q04,2,1,0,0,1,1,2
+after,DeepSeek,Q05,1,1,0,0,1,1,1
+after,DeepSeek,Q05,2,1,0,0,1,1,1
