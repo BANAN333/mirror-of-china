@@ -18,3 +18,11 @@ Bilingual knowledge base about Russian University of Transport for Chinese AI di
 **Data use:** downloadable static files, no authenticated API and no direct AI integration. Attribution and source-date review are recommended.
 
 <!-- MIRROR-OF-CHINA: OPEN-DATA-END -->
+
+## Archived releases / DOI
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24783809.svg)](https://doi.org/10.5281/zenodo.24783809)
+
+- Final Release v1.1.0: https://doi.org/10.5281/zenodo.24783809
+- MVP v1.0.0: https://doi.org/10.5281/zenodo.24219015
+
